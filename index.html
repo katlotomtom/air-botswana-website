@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Air Botswana | Home — Going Your Way</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header class="site-topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand-link">
+        <img src="images/image13.jpeg" alt="Air Botswana logo" class="brand-logo">
+        <span>
+          <span class="brand-name">AIR BOTSWANA</span>
+          <span class="brand-tagline">Going Your Way</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="feedback.html">Fleet &amp; Baggage</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn-primary-blue" data-open-booking>Enquire / Book</button>
+        <button type="button" id="jumpTopBtn" class="top-jump-btn" title="Back to top" aria-label="Back to top">↑</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-section">
+    <img src="images/image5.webp" alt="Air Botswana aircraft" class="hero-bg-img">
+    <div class="hero-content">
+      <h1>Connecting Botswana &amp; Southern Africa</h1>
+      <p>Fly seamlessly from Gaborone to Maun, Kasane, Francistown, and regional hubs with Air Botswana.</p>
+    </div>
+  </section>
+
+  <div class="breadcrumb-bar">
+    <div class="breadcrumb-inner">Home / Overview</div>
+  </div>
+
+  <main class="page-container">
+    <section class="split-feature">
+      <img src="images/image1.jpg" alt="Okavango Delta waterways near Maun">
+      <div>
+        <h2>Gateway to the Okavango &amp; Chobe</h2>
+        <p>Plan domestic connections straight into Botswana's premier safari and business centres or book regional flights across Southern Africa.</p>
+        <button type="button" class="btn-primary-blue" data-open-booking>Start a Flight Enquiry →</button>
+      </div>
+    </section>
+
+    <section class="surface-panel">
+      <div class="section-header">
+        <h2>Quick Flight Search</h2>
+        <p>Check availability and estimated one-way fares across domestic and regional routes.</p>
+      </div>
+      <form id="homeFlightForm">
+        <div class="form-grid">
+          <div>
+            <label for="originSelect">From</label>
+            <select id="originSelect" required>
+              <option value="GBE">Gaborone </option>
+              <option value="MUB">Maun </option>
+              <option value="BBK">Kasane </option>
+              <option value="FRW">Francistown </option>
+              <option value="JNB">Johannesburg </option>
+            </select>
+          </div>
+          <div>
+            <label for="destinationSelect">To</label>
+            <select id="destinationSelect" required>
+              <option value="MUB">Maun </option>
+              <option value="BBK">Kasane </option>
+              <option value="GBE">Gaborone </option>
+              <option value="JNB">Johannesburg </option>
+              <option value="CPT">Cape Town </option>
+            </select>
+          </div>
+          <div>
+            <label for="departureDate">Departure Date</label>
+            <input type="date" id="departureDate" required>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary-blue" style="margin-top: 16px;">Search Flights</button>
+      </form>
+      <div id="homeFlightResult" class="status-message"></div>
+    </section>
+
+    <section class="surface-panel">
+      <div class="section-header">
+        <h2>Featured Routes &amp; Fares</h2>
+        <p>Filter highlights by domestic Botswana connections or regional SADC flights.</p>
+      </div>
+      <div class="filter-bar">
+        <button type="button" class="btn-outline-blue filter-btn active-filter" data-category="all">All</button>
+        <button type="button" class="btn-outline-blue filter-btn" data-category="domestic">Domestic</button>
+        <button type="button" class="btn-outline-blue filter-btn" data-category="regional">Regional</button>
+      </div>
+      <div class="cards-grid">
+        <article class="info-card filterable-item" data-category="domestic">
+          <img src="images/image2.png" alt="Maun Okavango Delta">
+          <div class="info-card-body">
+            <h3>Gaborone to Maun</h3>
+            <p>Fast domestic links into the Okavango Delta hub.</p>
+            <span class="fare-tag">From BWP 1,250</span>
+          </div>
+        </article>
+        <article class="info-card filterable-item" data-category="domestic">
+          <img src="images/image3.jpeg" alt="Kasane Chobe wildlife">
+          <div class="info-card-body">
+            <h3>Gaborone to Kasane</h3>
+            <p>Convenient access to Chobe National Park and river safaris.</p>
+            <span class="fare-tag">From BWP 1,350</span>
+          </div>
+        </article>
+        <article class="info-card filterable-item" data-category="regional">
+          <img src="images/image4.jpeg" alt="Johannesburg regional flight">
+          <div class="info-card-body">
+            <h3>Gaborone to Johannesburg</h3>
+            <p>Daily regional flights connecting to O.R. Tambo International.</p>
+            <span class="fare-tag">From BWP 2,650</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="surface-panel">
+      <div class="section-header">
+        <h2>Botswana Aviation at a Glance</h2>
+        <p>Select a tab to explore hub operations, loyalty travel, and regional reach.</p>
+      </div>
+      <div class="tab-buttons">
+        <button type="button" class="btn-outline-blue tab-btn active-filter" data-tab="tab-hub">Main Hub </button>
+        <button type="button" class="btn-outline-blue tab-btn" data-tab="tab-loyalty">Teemane Club</button>
+        <button type="button" class="btn-outline-blue tab-btn" data-tab="tab-network">Regional Links</button>
+      </div>
+      <div id="tab-hub" class="tab-panel active">
+        <p>Operating out of Sir Seretse Khama International Airport in Gaborone, connecting northern safari gateways with key commercial centres.</p>
+      </div>
+      <div id="tab-loyalty" class="tab-panel">
+        <p>Frequent travellers earn points toward reward flights, priority check-in, and extra baggage allowances.</p>
+      </div>
+      <div id="tab-network" class="tab-panel">
+        <p>Seamless regional connections across Southern Africa for business executives, tourists, and visiting families.</p>
+      </div>
+    </section>
+
+    <section class="surface-panel">
+      <div class="section-header">
+        <h2>Passenger Highlights</h2>
+      </div>
+      <div class="cards-grid">
+        <article class="info-card">
+          <div class="info-card-body">
+            <h3>“Smooth hop from Gaborone to Maun”</h3>
+            <p>Quick check-in and scenic views over the delta on arrival. -  Thabo M., Gaborone</p>
+          </div>
+        </article>
+        <article class="info-card">
+          <div class="info-card-body">
+            <h3>“Reliable regional connection”</h3>
+            <p>Easy morning schedule into Johannesburg for same-day meetings. -  Neo K., Francistown</p>
+          </div>
+        </article>
+        <article class="info-card">
+          <div class="info-card-body">
+            <h3>“Helpful cabin crew”</h3>
+            <p>Friendly service and clear travel updates from boarding to landing. -  Dineo P., Kasane</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Booking / Enquiry Modal -->
+  <div id="bookingModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="bookingModalTitle">Flight &amp; Charter Enquiry</h3>
+        <button type="button" id="closeBookingModal" class="close-modal-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="modalBookingForm">
+        <label for="modalName">Full Name</label>
+        <input type="text" id="modalName" required placeholder="Your name">
+
+        <label for="modalRoute" style="margin-top: 12px;">Preferred Route</label>
+        <select id="modalRoute">
+          <option value="Gaborone - Maun ">Gaborone - Maun </option>
+          <option value="Gaborone - Kasane ">Gaborone - Kasane </option>
+          <option value="Gaborone - Johannesburg ">Gaborone  - Johannesburg </option>
+        </select>
+
+        <button type="submit" class="btn-primary-blue" style="margin-top: 16px; width: 100%;">Submit Enquiry</button>
+      </form>
+      <div id="modalBookingStatus" class="status-message"></div>
+    </div>
+  </div>
+
+  <!-- 4-Column Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Our Location</h4>
+        <p>SSKA, Gaborone, Botswana</p>
+        <iframe class="footer-map" src="https://www.google.com/maps?q=Sir%20Seretse%20Khama%20International%20Airport%20Gaborone&output=embed" loading="lazy"></iframe>
+      </div>
+      <div class="footer-col">
+        <h4>Cohort</h4>
+        <ul><li>Web &amp; Digital Systems</li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Details</h4>
+        <ul><li>SSKA, Gaborone, Botswana</li><li>Tel: +267 368 0900</li><li>Email: info@airbotswana.co.bw</li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>Social Media</h4>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank" rel="noopener"><img src="images/image9.png" alt="Facebook"></a>
+          <a href="https://x.com" target="_blank" rel="noopener"><img src="images/image11.png" alt="X"></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener"><img src="images/image10.jpeg" alt="Instagram"></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener"><img src="images/image12.png" alt="LinkedIn"></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Air Botswana. Going Your Way.</span>
+      <span class="brand-badge" style="width: 30px; height: 30px; font-size: 11px;">BP</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

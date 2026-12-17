@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Air Botswana | Passenger Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header class="site-topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand-link">
+        <img src="images/image13.jpeg" alt="Air Botswana logo" class="brand-logo">
+        <span>
+          <span class="brand-name">AIR BOTSWANA</span>
+          <span class="brand-tagline">Going Your Way</span>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="fleet.html">Fleet &amp; Baggage</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="feedback.html" class="active">Feedback</a>
+      </nav>
+      <div class="topbar-actions">
+        <button type="button" class="btn-primary-blue" data-open-booking>Enquire / Book</button>
+        <button type="button" id="jumpTopBtn" class="top-jump-btn">↑</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="breadcrumb-bar">
+    <div class="breadcrumb-inner">Home / Feedback</div>
+  </div>
+
+  <main class="page-container">
+    <section class="surface-panel">
+      <div class="section-header">
+        <h2>Rate Your Flight Experience</h2>
+        <p>Help Us Improve Your Journey - tell us about check-in, cabin crew, and punctuality.</p>
+      </div>
+
+      <form id="feedbackForm">
+        <div class="form-grid">
+          <div>
+            <label for="fName">Passenger Name (Optional)</label>
+            <input type="text" id="fName" placeholder="Enter your name">
+          </div>
+          <div>
+            <label for="fFlight">Flight Route / Number</label>
+            <input type="text" id="fFlight" placeholder="e.g. BP 211 (Gaborone - Johannesburg)" required>
+          </div>
+        </div>
+
+        <label for="fRating" style="margin-top:16px;">Overall Service Rating</label>
+        <select id="fRating" required>
+          <option value="">Select rating</option>
+          <option value="5 - Excellent">5 - Excellent</option>
+          <option value="4 - Good">4 - Good</option>
+          <option value="3 - Average">3 - Average</option>
+          <option value="2 - Poor">2 - Poor</option>
+          <option value="1 - Very Dissatisfied">1 - Very Dissatisfied</option>
+        </select>
+
+        <label style="margin-top:16px;">What went well? Tick all that apply</label>
+        <div class="check-row">
+          <label><input type="checkbox"> Check-in</label>
+          <label><input type="checkbox"> Cabin Crew</label>
+          <label><input type="checkbox"> Punctuality</label>
+          <label><input type="checkbox"> Baggage</label>
+          <label><input type="checkbox"> Comfort</label>
+        </div>
+
+        <label for="fComments" style="margin-top:16px;">Your Comments or Suggestions</label>
+        <textarea id="fComments" rows="4" placeholder="Tell us about check-in, cabin crew, or punctuality..." required></textarea>
+
+        <button type="submit" class="btn-primary-blue" style="margin-top:16px; width:100%;">Submit Feedback</button>
+      </form>
+      <div id="feedbackResult" class="status-message"></div>
+    </section>
+
+    <section class="surface-panel">
+      <div class="section-header"><h2>What Passengers Say</h2></div>
+      <div class="cards-grid">
+        <article class="info-card"><div class="info-card-body"><h3>★★★★★ Smooth hop</h3><p>Quick check-in and scenic views over the delta. - Thabo M.</p></div></article>
+        <article class="info-card"><div class="info-card-body"><h3>★★★★★ Reliable</h3><p>Easy morning schedule into Johannesburg. - Neo K.</p></div></article>
+        <article class="info-card"><div class="info-card-body"><h3>★★★★★ Helpful crew</h3><p>Friendly service from boarding to landing. - Dineo P.</p></div></article>
+      </div>
+    </section>
+  </main>
+
+  <!-- 4-Column Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Our Location</h4>
+        <p>SSKA, Gaborone, Botswana</p>
+        <iframe class="footer-map" src="https://www.google.com/maps?q=Sir%20Seretse%20Khama%20International%20Airport%20Gaborone&output=embed" loading="lazy"></iframe>
+      </div>
+      <div class="footer-col">
+        <h4>Cohort</h4>
+        <ul><li>Web &amp; Digital Systems</li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Details</h4>
+        <ul><li>SSKA, Gaborone, Botswana</li><li>Tel: +267 368 0900</li><li>Email: info@airbotswana.co.bw</li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>Social Media</h4>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank" rel="noopener"><img src="images/image9.png" alt="Facebook"></a>
+          <a href="https://x.com" target="_blank" rel="noopener"><img src="images/image11.png" alt="X"></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener"><img src="images/image10.jpeg" alt="Instagram"></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener"><img src="images/image12.png" alt="LinkedIn"></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Air Botswana. Going Your Way.</span>
+      <span class="brand-badge" style="width: 30px; height: 30px; font-size: 11px;">BP</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

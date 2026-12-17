@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Air Botswana | Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header class="site-topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand-link">
+        <img src="images/image13.jpeg" alt="Air Botswana logo" class="brand-logo">
+        <span>
+          <span class="brand-name">AIR BOTSWANA</span>
+          <span class="brand-tagline">Going Your Way</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="fleet.html">Fleet &amp; Baggage</a>
+        <a href="contact.html" class="active">Contact Us</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn-primary-blue" data-open-booking>Enquire / Book</button>
+        <button type="button" id="jumpTopBtn" class="top-jump-btn" title="Back to top" aria-label="Back to top">↑</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-section" style="min-height: 280px;">
+    <img src="images/image15.jpeg" alt="Air Botswana aircraft" class="hero-bg-img">
+    <div class="hero-content">
+      <h1>Contact Air Botswana</h1>
+      <p>Reach reservations, ticket desks, and airport sales offices across Botswana.</p>
+    </div>
+  </section>
+
+  <div class="breadcrumb-bar">
+    <div class="breadcrumb-inner">Home / Contact Us</div>
+  </div>
+
+  <main class="page-container">
+    <section class="surface-panel">
+      <div class="section-header">
+        <h2>Sales &amp; Airport Offices</h2>
+      </div>
+      <div class="cards-grid">
+        <article class="info-card">
+          <div class="info-card-body">
+            <h3>Gaborone (SSKA)</h3>
+            <p>Sir Seretse Khama International Airport<br>Tel: +267 368 0900</p>
+          </div>
+        </article>
+        <article class="info-card">
+          <div class="info-card-body">
+            <h3>Maun </h3>
+            <p>Maun Airport Terminal<br>Tel: +267 686 0391</p>
+          </div>
+        </article>
+        <article class="info-card">
+          <div class="info-card-body">
+            <h3>Kasane </h3>
+            <p>Kasane Airport Office<br>Tel: +267 625 0161</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="surface-panel">
+      <div class="section-header">
+        <h2>Send an Enquiry</h2>
+      </div>
+      <form id="contactForm">
+        <div class="form-grid">
+          <div>
+            <label for="contactName">Full Name</label>
+            <input type="text" id="contactName" required placeholder="e.g. Kagiso Molefe">
+          </div>
+          <div>
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" required placeholder="name@example.com">
+          </div>
+          <div>
+            <label for="contactOffice">Target Office</label>
+            <select id="contactOffice">
+              <option value="Gaborone Head Office">Gaborone Head Office</option>
+              <option value="Maun Sales Desk">Maun Sales Desk</option>
+              <option value="Kasane Sales Desk">Kasane Sales Desk</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-top: 14px;">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" rows="4" required placeholder="How can we help with your travel?"></textarea>
+        </div>
+        <button type="submit" class="btn-primary-blue" style="margin-top: 16px;">Send Message</button>
+      </form>
+      <div id="contactStatus" class="status-message"></div>
+    </section>
+  </main>
+
+  <div id="bookingModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="bookingModalTitle">Flight &amp; Charter Enquiry</h3>
+        <button type="button" id="closeBookingModal" class="close-modal-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="modalBookingForm">
+        <label for="modalName">Full Name</label>
+        <input type="text" id="modalName" required placeholder="Your name">
+        <label for="modalRoute" style="margin-top: 12px;">Preferred Route</label>
+        <select id="modalRoute">
+          <option value="Gaborone - Maun ">Gaborone - Maun </option>
+          <option value="Gaborone - Kasane ">Gaborone  - Kasane</option>
+          <option value="Gaborone - Johannesburg ">Gaborone - Johannesburg </option>
+        </select>
+        <button type="submit" class="btn-primary-blue" style="margin-top: 16px; width: 100%;">Submit Enquiry</button>
+      </form>
+      <div id="modalBookingStatus" class="status-message"></div>
+    </div>
+  </div>
+
+  <!-- 4-Column Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Our Location</h4>
+        <p>SSKA, Gaborone, Botswana</p>
+        <iframe class="footer-map" src="https://www.google.com/maps?q=Sir%20Seretse%20Khama%20International%20Airport%20Gaborone&output=embed" loading="lazy"></iframe>
+      </div>
+      <div class="footer-col">
+        <h4>Cohort</h4>
+        <ul><li>Web &amp; Digital Systems</li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Details</h4>
+        <ul><li>SSKA, Gaborone, Botswana</li><li>Tel: +267 368 0900</li><li>Email: info@airbotswana.co.bw</li></ul>
+      </div>
+      <div class="footer-col">
+        <h4>Social Media</h4>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank" rel="noopener"><img src="images/image9.png" alt="Facebook"></a>
+          <a href="https://x.com" target="_blank" rel="noopener"><img src="images/image11.png" alt="X"></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener"><img src="images/image10.jpeg" alt="Instagram"></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener"><img src="images/image12.png" alt="LinkedIn"></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Air Botswana. Going Your Way.</span>
+      <span class="brand-badge" style="width: 30px; height: 30px; font-size: 11px;">BP</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
